@@ -9,10 +9,9 @@ import { siteConfig } from "@/config/site";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: {
-    default: siteConfig.name,
-    template: `%s | ${siteConfig.name}`,
-  },
+  icons: {"icon":"/legalintel.ico"},
+
+  title: "legalintel",
   description: siteConfig.description,
 };
 
